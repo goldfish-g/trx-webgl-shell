@@ -59,3 +59,8 @@ Each play session starts with a full page load, so every session gets a
 fresh engine. Game data lives in IndexedDB, one record per file. A profile's
 saves live in IndexedDB databases of their own, named
 `/profiles/<profile>/<mod>`, which the engine sees at `/persist/<mod>`.
+
+## License
+
+Free software under the GNU General Public License, version 3: see
+[LICENSE](LICENSE).
